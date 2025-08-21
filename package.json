@@ -1,0 +1,19 @@
+{
+  "name": "bullmq-k6-example",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@bull-board/api": "^6.12.1",
+    "@bull-board/express": "^6.12.1",
+    "bullmq": "^5.58.0",
+    "express": "^5.1.0",
+    "ioredis": "^5.7.0"
+  }
+}
